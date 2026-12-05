@@ -1,3 +1,5 @@
+[![Now playing on spotatui](https://spotatui.com/widget/taker.svg)](https://spotatui.com)
+
 # [MY WEBSITE HERE!](https://yofreormaza.sizou.workers.dev/)
 
 # Me
